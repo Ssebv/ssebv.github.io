@@ -443,7 +443,7 @@ PAGES = {
     },
     "construye-hoy": {
         "en": dict(
-            title="Construye Hoy: daily site control for construction firms",
+            title="BuildLab: daily site control for construction firms",
             summary="A field app, a web panel and AI that reads invoices and quantity take-offs for construction firms with several sites: the model proposes, a person confirms, and the database decides who sees what.",
             body=f"""
 <p class="lead">Daily reports, GPS attendance, warehouse, schedule, cost control and a client portal, for small and mid-sized construction firms running several sites at once. One app serves the site manager, the warehouse, workers, subcontractors and the client, and a web panel serves owners and accounting. I build it as an independent contractor for a construction firm, where it is in a pilot. Everything shown here uses fictional data.</p>
@@ -451,7 +451,7 @@ PAGES = {
 <p class="cap">The client portal, with a fictional firm and house.</p>
 
 <h2 id="stack">How it is put together</h2>
-{arch("Construye Hoy architecture", [("Apps", ["*Expo app with five roles, offline first", "Web panel for owners and accounting"]), ("Server", ["Hono API on Cloudflare Workers", "AI reading, invitations, 2FA, QR access", "Scheduled jobs"]), ("Data", ["*PostgreSQL with row-level security", "Files and encrypted fields"])])}
+{arch("BuildLab architecture", [("Apps", ["*Expo app with five roles, offline first", "Web panel for owners and accounting"]), ("Server", ["Hono API on Cloudflare Workers", "AI reading, invitations, 2FA, QR access", "Scheduled jobs"]), ("Data", ["*PostgreSQL with row-level security", "Files and encrypted fields"])])}
 <p>The apps read and write the database directly with the user's own session, so row-level security decides what each person sees. The API only does what a user cannot do alone, and it uses elevated access only for those cases. Domain logic that every app needs lives in one shared package.</p>
 
 <h2 id="ai">AI that proposes and waits for a person</h2>
@@ -476,7 +476,7 @@ PAGES = {
 """,
         ),
         "es": dict(
-            title="Construye Hoy: control diario de obras para constructoras",
+            title="BuildLab: control diario de obras para constructoras",
             summary="Una app de terreno, un panel web e IA que lee facturas y cubicaciones para constructoras con varias obras: el modelo propone, una persona confirma y la base de datos decide quién ve qué.",
             body=f"""
 <p class="lead">Partes diarios, asistencia con GPS, bodega, programa, control de costos y un portal para el cliente, para constructoras pequeñas y medianas con varias obras a la vez. Una app sirve al jefe de obra, a bodega, a trabajadores, a subcontratos y al cliente, y un panel web a los dueños y a contabilidad. La desarrollo como independiente para una constructora, donde está en piloto. Todo lo que se ve aquí usa datos ficticios.</p>
@@ -484,7 +484,7 @@ PAGES = {
 <p class="cap">El portal del cliente, con una constructora y una casa ficticias.</p>
 
 <h2 id="stack">Cómo está armada</h2>
-{arch("Arquitectura de Construye Hoy", [("Apps", ["*App Expo con cinco roles, primero sin conexión", "Panel web para dueños y contabilidad"]), ("Servidor", ["API Hono en Cloudflare Workers", "Lectura con IA, invitaciones, 2FA, acceso con QR", "Tareas programadas"]), ("Datos", ["*PostgreSQL con seguridad por fila", "Archivos y campos cifrados"])])}
+{arch("Arquitectura de BuildLab", [("Apps", ["*App Expo con cinco roles, primero sin conexión", "Panel web para dueños y contabilidad"]), ("Servidor", ["API Hono en Cloudflare Workers", "Lectura con IA, invitaciones, 2FA, acceso con QR", "Tareas programadas"]), ("Datos", ["*PostgreSQL con seguridad por fila", "Archivos y campos cifrados"])])}
 <p>Las apps leen y escriben en la base directamente con la sesión de cada usuario, así que la seguridad por fila decide qué ve cada persona. La API solo hace lo que un usuario no puede hacer solo, y usa acceso elevado únicamente en esos casos. La lógica del negocio que necesitan todas las apps vive en un paquete compartido.</p>
 
 <h2 id="ia">IA que propone y espera a una persona</h2>

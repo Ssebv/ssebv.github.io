@@ -10,14 +10,14 @@
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0c0e12" media="(prefers-color-scheme: dark)">
 
-<title>Construye Hoy: daily site control for construction firms — Sebastián Allende</title>
+<title>BuildLab: daily site control for construction firms — Sebastián Allende</title>
 <meta name="description" content="A field app, a web panel and AI that reads invoices and quantity take-offs for construction firms with several sites: the model proposes, a person confirms, and the database decides who sees what.">
 <link rel="canonical" href="https://ssebv.github.io/projects/construye-hoy.html">
 <link rel="alternate" hreflang="en" href="https://ssebv.github.io/projects/construye-hoy.html">
 <link rel="alternate" hreflang="es" href="https://ssebv.github.io/es/projects/construye-hoy.html">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="en_US">
-<meta property="og:title" content="Construye Hoy: daily site control for construction firms">
+<meta property="og:title" content="BuildLab: daily site control for construction firms">
 <meta property="og:description" content="A field app, a web panel and AI that reads invoices and quantity take-offs for construction firms with several sites: the model proposes, a person confirms, and the database decides who sees what.">
 <meta property="og:url" content="https://ssebv.github.io/projects/construye-hoy.html">
 <meta property="og:image" content="https://ssebv.github.io/og-construye-hoy.png">
@@ -29,7 +29,7 @@
 {
   "@context": "https://schema.org",
   "@type": "TechArticle",
-  "headline": "Construye Hoy: daily site control for construction firms",
+  "headline": "BuildLab: daily site control for construction firms",
   "description": "A field app, a web panel and AI that reads invoices and quantity take-offs for construction firms with several sites: the model proposes, a person confirms, and the database decides who sees what.",
   "image": "https://ssebv.github.io/og-construye-hoy.png",
   "url": "https://ssebv.github.io/projects/construye-hoy.html",
@@ -66,14 +66,14 @@
   <main id="main">
   <article class="page">
 
-    <h1>Construye Hoy: daily site control for construction firms</h1>
+    <h1>BuildLab: daily site control for construction firms</h1>
 
 <p class="lead">Daily reports, GPS attendance, warehouse, schedule, cost control and a client portal, for small and mid-sized construction firms running several sites at once. One app serves the site manager, the warehouse, workers, subcontractors and the client, and a web panel serves owners and accounting. I build it as an independent contractor for a construction firm, where it is in a pilot. Everything shown here uses fictional data.</p>
 <div class="phones" role="group" aria-label="Client portal screens"><div><img src="../img/app-construye-avance.webp" alt="Client portal home with progress, the delivery date and a decision the client still owes" width="540" height="1169" loading="lazy" decoding="async"><span>Progress</span></div><div><img src="../img/app-construye-adicional.webp" alt="A change order with its price, VAT and an approve button" width="540" height="1169" loading="lazy" decoding="async"><span>Change order</span></div><div><img src="../img/app-construye-mensajes.webp" alt="Messages between the client and the site manager, linked to the change order" width="540" height="1169" loading="lazy" decoding="async"><span>Messages</span></div></div>
 <p class="cap">The client portal, with a fictional firm and house.</p>
 
 <h2 id="stack">How it is put together</h2>
-<ol class="arch" aria-label="Construye Hoy architecture"><li><b>Apps</b><ul><li class="key">Expo app with five roles, offline first</li><li>Web panel for owners and accounting</li></ul></li><li><b>Server</b><ul><li>Hono API on Cloudflare Workers</li><li>AI reading, invitations, 2FA, QR access</li><li>Scheduled jobs</li></ul></li><li><b>Data</b><ul><li class="key">PostgreSQL with row-level security</li><li>Files and encrypted fields</li></ul></li></ol>
+<ol class="arch" aria-label="BuildLab architecture"><li><b>Apps</b><ul><li class="key">Expo app with five roles, offline first</li><li>Web panel for owners and accounting</li></ul></li><li><b>Server</b><ul><li>Hono API on Cloudflare Workers</li><li>AI reading, invitations, 2FA, QR access</li><li>Scheduled jobs</li></ul></li><li><b>Data</b><ul><li class="key">PostgreSQL with row-level security</li><li>Files and encrypted fields</li></ul></li></ol>
 <p>The apps read and write the database directly with the user's own session, so row-level security decides what each person sees. The API only does what a user cannot do alone, and it uses elevated access only for those cases. Domain logic that every app needs lives in one shared package.</p>
 
 <h2 id="ai">AI that proposes and waits for a person</h2>

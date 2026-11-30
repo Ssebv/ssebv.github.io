@@ -2,37 +2,37 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://ssebv.github.io/</loc>
+    <loc>https://ssebv.github.io/</loc><lastmod>2026-11-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://ssebv.github.io/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://ssebv.github.io/es/"/>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://ssebv.github.io/es/</loc>
+    <loc>https://ssebv.github.io/es/</loc><lastmod>2026-11-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://ssebv.github.io/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://ssebv.github.io/es/"/>
     <priority>1.0</priority>
   </url>
-  <url><loc>https://ssebv.github.io/writing/</loc><priority>0.8</priority></url>
-  <url><loc>https://ssebv.github.io/es/writing/</loc><priority>0.8</priority></url>
-  <url><loc>https://ssebv.github.io/projects/apps.html</loc><priority>0.8</priority></url>
-  <url><loc>https://ssebv.github.io/es/projects/apps.html</loc><priority>0.8</priority></url>
-  <url><loc>https://ssebv.github.io/projects/citofonia.html</loc><priority>0.8</priority></url>
-  <url><loc>https://ssebv.github.io/es/projects/citofonia.html</loc><priority>0.8</priority></url>
-  <url><loc>https://ssebv.github.io/projects/construye-hoy.html</loc><priority>0.8</priority></url>
-  <url><loc>https://ssebv.github.io/es/projects/construye-hoy.html</loc><priority>0.8</priority></url>
-  <url><loc>https://ssebv.github.io/projects/flagforge.html</loc><priority>0.8</priority></url>
-  <url><loc>https://ssebv.github.io/es/projects/flagforge.html</loc><priority>0.8</priority></url>
-  <url><loc>https://ssebv.github.io/projects/how-i-build.html</loc><priority>0.8</priority></url>
-  <url><loc>https://ssebv.github.io/es/projects/how-i-build.html</loc><priority>0.8</priority></url>
-  <url><loc>https://ssebv.github.io/projects/modomax.html</loc><priority>0.8</priority></url>
-  <url><loc>https://ssebv.github.io/es/projects/modomax.html</loc><priority>0.8</priority></url>
-  <url><loc>https://ssebv.github.io/projects/odoo-rag.html</loc><priority>0.8</priority></url>
-  <url><loc>https://ssebv.github.io/es/projects/odoo-rag.html</loc><priority>0.8</priority></url>
-  <url><loc>https://ssebv.github.io/projects/sac-next.html</loc><priority>0.8</priority></url>
-  <url><loc>https://ssebv.github.io/es/projects/sac-next.html</loc><priority>0.8</priority></url>
-  <url><loc>https://ssebv.github.io/es/writing/erp-migration.html</loc><priority>0.8</priority></url>
-  <url><loc>https://ssebv.github.io/es/writing/health-check.html</loc><priority>0.8</priority></url>
-  <url><loc>https://ssebv.github.io/writing/erp-migration.html</loc><priority>0.8</priority></url>
-  <url><loc>https://ssebv.github.io/writing/health-check.html</loc><priority>0.8</priority></url>
+  <url><loc>https://ssebv.github.io/writing/</loc><lastmod>2026-11-09</lastmod><priority>0.8</priority></url>
+  <url><loc>https://ssebv.github.io/es/writing/</loc><lastmod>2026-11-09</lastmod><priority>0.8</priority></url>
+  <url><loc>https://ssebv.github.io/projects/apps.html</loc><lastmod>2026-11-09</lastmod><priority>0.8</priority></url>
+  <url><loc>https://ssebv.github.io/es/projects/apps.html</loc><lastmod>2026-11-09</lastmod><priority>0.8</priority></url>
+  <url><loc>https://ssebv.github.io/projects/citofonia.html</loc><lastmod>2026-11-09</lastmod><priority>0.8</priority></url>
+  <url><loc>https://ssebv.github.io/es/projects/citofonia.html</loc><lastmod>2026-11-09</lastmod><priority>0.8</priority></url>
+  <url><loc>https://ssebv.github.io/projects/construye-hoy.html</loc><lastmod>2026-11-09</lastmod><priority>0.8</priority></url>
+  <url><loc>https://ssebv.github.io/es/projects/construye-hoy.html</loc><lastmod>2026-11-09</lastmod><priority>0.8</priority></url>
+  <url><loc>https://ssebv.github.io/projects/flagforge.html</loc><lastmod>2026-11-09</lastmod><priority>0.8</priority></url>
+  <url><loc>https://ssebv.github.io/es/projects/flagforge.html</loc><lastmod>2026-11-09</lastmod><priority>0.8</priority></url>
+  <url><loc>https://ssebv.github.io/projects/how-i-build.html</loc><lastmod>2026-11-09</lastmod><priority>0.8</priority></url>
+  <url><loc>https://ssebv.github.io/es/projects/how-i-build.html</loc><lastmod>2026-11-09</lastmod><priority>0.8</priority></url>
+  <url><loc>https://ssebv.github.io/projects/modomax.html</loc><lastmod>2026-11-09</lastmod><priority>0.8</priority></url>
+  <url><loc>https://ssebv.github.io/es/projects/modomax.html</loc><lastmod>2026-11-09</lastmod><priority>0.8</priority></url>
+  <url><loc>https://ssebv.github.io/projects/odoo-rag.html</loc><lastmod>2026-11-09</lastmod><priority>0.8</priority></url>
+  <url><loc>https://ssebv.github.io/es/projects/odoo-rag.html</loc><lastmod>2026-11-09</lastmod><priority>0.8</priority></url>
+  <url><loc>https://ssebv.github.io/projects/sac-next.html</loc><lastmod>2026-11-09</lastmod><priority>0.8</priority></url>
+  <url><loc>https://ssebv.github.io/es/projects/sac-next.html</loc><lastmod>2026-11-09</lastmod><priority>0.8</priority></url>
+  <url><loc>https://ssebv.github.io/es/writing/erp-migration.html</loc><lastmod>2026-11-09</lastmod><priority>0.8</priority></url>
+  <url><loc>https://ssebv.github.io/es/writing/health-check.html</loc><lastmod>2026-11-09</lastmod><priority>0.8</priority></url>
+  <url><loc>https://ssebv.github.io/writing/erp-migration.html</loc><lastmod>2026-11-09</lastmod><priority>0.8</priority></url>
+  <url><loc>https://ssebv.github.io/writing/health-check.html</loc><lastmod>2026-11-09</lastmod><priority>0.8</priority></url>
 </urlset>

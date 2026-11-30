@@ -10,14 +10,14 @@
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0c0e12" media="(prefers-color-scheme: dark)">
 
-<title>Construye Hoy: control diario de obras para constructoras — Sebastián Allende</title>
+<title>BuildLab: control diario de obras para constructoras — Sebastián Allende</title>
 <meta name="description" content="Una app de terreno, un panel web e IA que lee facturas y cubicaciones para constructoras con varias obras: el modelo propone, una persona confirma y la base de datos decide quién ve qué.">
 <link rel="canonical" href="https://ssebv.github.io/es/projects/construye-hoy.html">
 <link rel="alternate" hreflang="en" href="https://ssebv.github.io/projects/construye-hoy.html">
 <link rel="alternate" hreflang="es" href="https://ssebv.github.io/es/projects/construye-hoy.html">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="es_CL">
-<meta property="og:title" content="Construye Hoy: control diario de obras para constructoras">
+<meta property="og:title" content="BuildLab: control diario de obras para constructoras">
 <meta property="og:description" content="Una app de terreno, un panel web e IA que lee facturas y cubicaciones para constructoras con varias obras: el modelo propone, una persona confirma y la base de datos decide quién ve qué.">
 <meta property="og:url" content="https://ssebv.github.io/es/projects/construye-hoy.html">
 <meta property="og:image" content="https://ssebv.github.io/og-construye-hoy-es.png">
@@ -29,7 +29,7 @@
 {
   "@context": "https://schema.org",
   "@type": "TechArticle",
-  "headline": "Construye Hoy: control diario de obras para constructoras",
+  "headline": "BuildLab: control diario de obras para constructoras",
   "description": "Una app de terreno, un panel web e IA que lee facturas y cubicaciones para constructoras con varias obras: el modelo propone, una persona confirma y la base de datos decide quién ve qué.",
   "image": "https://ssebv.github.io/og-construye-hoy-es.png",
   "url": "https://ssebv.github.io/es/projects/construye-hoy.html",
@@ -66,14 +66,14 @@
   <main id="main">
   <article class="page">
 
-    <h1>Construye Hoy: control diario de obras para constructoras</h1>
+    <h1>BuildLab: control diario de obras para constructoras</h1>
 
 <p class="lead">Partes diarios, asistencia con GPS, bodega, programa, control de costos y un portal para el cliente, para constructoras pequeñas y medianas con varias obras a la vez. Una app sirve al jefe de obra, a bodega, a trabajadores, a subcontratos y al cliente, y un panel web a los dueños y a contabilidad. La desarrollo como independiente para una constructora, donde está en piloto. Todo lo que se ve aquí usa datos ficticios.</p>
 <div class="phones" role="group" aria-label="Pantallas del portal del cliente"><div><img src="../../img/app-construye-avance.webp" alt="Inicio del portal del cliente con el avance, la fecha de entrega y una decisión pendiente" width="540" height="1169" loading="lazy" decoding="async"><span>Avance</span></div><div><img src="../../img/app-construye-adicional.webp" alt="Un adicional con su precio, IVA y un botón para aprobarlo" width="540" height="1169" loading="lazy" decoding="async"><span>Adicional</span></div><div><img src="../../img/app-construye-mensajes.webp" alt="Mensajes entre el cliente y el jefe de obra, ligados al adicional" width="540" height="1169" loading="lazy" decoding="async"><span>Mensajes</span></div></div>
 <p class="cap">El portal del cliente, con una constructora y una casa ficticias.</p>
 
 <h2 id="stack">Cómo está armada</h2>
-<ol class="arch" aria-label="Arquitectura de Construye Hoy"><li><b>Apps</b><ul><li class="key">App Expo con cinco roles, primero sin conexión</li><li>Panel web para dueños y contabilidad</li></ul></li><li><b>Servidor</b><ul><li>API Hono en Cloudflare Workers</li><li>Lectura con IA, invitaciones, 2FA, acceso con QR</li><li>Tareas programadas</li></ul></li><li><b>Datos</b><ul><li class="key">PostgreSQL con seguridad por fila</li><li>Archivos y campos cifrados</li></ul></li></ol>
+<ol class="arch" aria-label="Arquitectura de BuildLab"><li><b>Apps</b><ul><li class="key">App Expo con cinco roles, primero sin conexión</li><li>Panel web para dueños y contabilidad</li></ul></li><li><b>Servidor</b><ul><li>API Hono en Cloudflare Workers</li><li>Lectura con IA, invitaciones, 2FA, acceso con QR</li><li>Tareas programadas</li></ul></li><li><b>Datos</b><ul><li class="key">PostgreSQL con seguridad por fila</li><li>Archivos y campos cifrados</li></ul></li></ol>
 <p>Las apps leen y escriben en la base directamente con la sesión de cada usuario, así que la seguridad por fila decide qué ve cada persona. La API solo hace lo que un usuario no puede hacer solo, y usa acceso elevado únicamente en esos casos. La lógica del negocio que necesitan todas las apps vive en un paquete compartido.</p>
 
 <h2 id="ia">IA que propone y espera a una persona</h2>

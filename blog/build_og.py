@@ -12,8 +12,8 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 
 CARDS = {
-    "home": ("Sebastián Allende Cuello", "Full stack software engineer — ERP and applied AI", [("Odoo 14 → 19", "production migration, 4 companies"), ("Construye Hoy", "pilot with a construction firm"), ("RAG", "measured, not assumed")]),
-    "home-es": ("Sebastián Allende Cuello", "Ingeniero de software full stack — ERP e IA aplicada", [("Odoo 14 → 19", "en producción, 4 empresas"), ("Construye Hoy", "piloto con una constructora"), ("RAG", "medido, no supuesto")]),
+    "home": ("Sebastián Allende Cuello", "Full stack software engineer — ERP and applied AI", [("Odoo 14 → 19", "production migration, 4 companies"), ("BuildLab", "pilot with a construction firm"), ("RAG", "measured, not assumed")]),
+    "home-es": ("Sebastián Allende Cuello", "Ingeniero de software full stack — ERP e IA aplicada", [("Odoo 14 → 19", "en producción, 4 empresas"), ("BuildLab", "piloto con una constructora"), ("RAG", "medido, no supuesto")]),
     "odoo-rag": ("Odoo RAG", "A docs assistant I can measure", [("0.822", "recall@5 on 45 questions"), ("0.50 → 0.90", "Spanish recall@5"), ("0 of 20", "in-scope questions wrongly refused")]),
     "odoo-rag-es": ("Odoo RAG", "Un asistente de documentación que puedo medir", [("0,822", "recall@5 en 45 preguntas"), ("0,50 → 0,90", "recall@5 en español"), ("0 de 20", "preguntas válidas rechazadas")]),
     "modomax": ("ModoMax", "An online store with AI assistants", [("End to end", "designed and built by me"), ("WhatsApp", "support, stale replies dropped"), ("TypeScript", "store, checkout and admin")]),
@@ -24,8 +24,8 @@ CARDS = {
     "citofonia-es": ("Citofonía", "El citófono del edificio en el celular", [("Llamadas", "una máquina de estados por depto, en el servidor"), ("Privacidad", "incorporada en los datos y probada")]),
     "flagforge": ("FlagForge", "Feature flags in Rust, one engine everywhere", [("Under a microsecond", "per evaluation, worst case measured"), ("245 tests", "in four layers, open source")]),
     "flagforge-es": ("FlagForge", "Feature flags en Rust, un solo motor en todas partes", [("Menos de 1 microsegundo", "por evaluación, en el peor caso medido"), ("245 pruebas", "en cuatro capas, código abierto")]),
-    "construye-hoy": ("Construye Hoy", "Site control for construction firms, with AI that proposes", [("Five roles", "one app, offline first"), ("101 test files", "and no network in any of them")]),
-    "construye-hoy-es": ("Construye Hoy", "Control de obras, con IA que propone", [("Cinco roles", "una app, primero sin conexión"), ("101 archivos de prueba", "y ninguno usa la red")]),
+    "construye-hoy": ("BuildLab", "Site control for construction firms, with AI that proposes", [("Five roles", "one app, offline first"), ("101 test files", "and no network in any of them")]),
+    "construye-hoy-es": ("BuildLab", "Control de obras, con IA que propone", [("Cinco roles", "una app, primero sin conexión"), ("101 archivos de prueba", "y ninguno usa la red")]),
     "sac-next": ("SAC Next", "Community alarms: remotes, sirens and a live console", [("Signed commands", "that expire, and silence that is reported"), ("One stack per client", "with encrypted data and backups")]),
     "sac-next-es": ("SAC Next", "Alarma comunitaria: controles, sirenas y una consola en vivo", [("Órdenes firmadas", "que vencen, y el silencio se informa"), ("Un stack por cliente", "con datos y respaldos cifrados")]),
     "how-i-build": ("How I organize development", "process and architecture", [("5 systems", "their architecture and the reasons behind it"), ("8 steps", "from plan to production, with real examples")]),

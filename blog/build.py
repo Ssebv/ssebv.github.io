@@ -458,6 +458,24 @@ def render_feed(posts, out_root):
 """)
 
 
+def _lastmod(ruta):
+    """Fecha del último commit de la página (AAAA-MM-DD), o vacío si aún no tiene."""
+    import subprocess
+    r = subprocess.run(["git", "log", "-1", "--format=%cs", "--", ruta], cwd=ROOT, capture_output=True, text=True)
+    return r.stdout.strip()
+
+
+def _con_lastmod(xml):
+    def poner(m):
+        loc = m.group(1)
+        ruta = loc[len(SITE) + 1:] or "index.html"
+        if ruta.endswith("/"):
+            ruta += "index.html"
+        f = _lastmod(ruta)
+        return f"<loc>{loc}</loc><lastmod>{f}</lastmod>" if f else m.group(0)
+    return re.sub(r"<loc>([^<]+)</loc>", poner, xml)
+
+
 def render_sitemap(posts, out_root):
     urls = [f"""  <url>
     <loc>{SITE}/</loc>
@@ -483,7 +501,7 @@ def render_sitemap(posts, out_root):
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"\n'
         '        xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
-        + "\n".join(urls) + "\n</urlset>\n")
+        + _con_lastmod("\n".join(urls)) + "\n</urlset>\n")
 
 
 def build(out_root):
